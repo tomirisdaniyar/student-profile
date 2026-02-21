@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #eef2ff, #fdfbff);
+}
+
+.container {
+  max-width: 950px;
+  margin: 60px auto;
+  display: flex;
+  gap: 30px;
+}
+
+.profile-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 15px;
+  border: 3px solid #fff;
+}
+
+
+.profile-card {
+  width: 300px;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  background: linear-gradient(135deg, #4f6df5, #6c8cff);
+  color: #fff;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.profile-card img {
+  border-radius: 50%;
+  border: 3px solid #fff;
+  margin-bottom: 15px;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.active {
+  background: #2ecc71;
+}
+
+.inactive {
+  background: #e74c3c;
+}
+
+
+.profile-bottom {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.3);
+  text-align: left;
+}
+
+.profile-bottom h4 {
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+
+.form {
+  flex: 1;
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.form input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.checkbox-row {
+  margin-top: 15px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-weight: normal;
+}
+
+.checkbox-label input {
+  width: 18px;
+  height: 18px;
+}
+
+
+button {
+  margin-top: 25px;
+  padding: 12px;
+  width: 100%;
+  background: #4f6df5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+
+.highlight{
+  background-color: rgb(18, 241, 33);
+  padding: 10px;
+}
